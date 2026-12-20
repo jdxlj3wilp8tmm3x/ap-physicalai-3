@@ -86,13 +86,13 @@ class LeRobotWriter:
             )
 
         for obs, state, action in zip(obs_arr, state_arr, act_arr, strict=True):
-            # TODO (Урок 4, часть 2): соберите словарь frame с состоянием,
-            # действием, изображением и текстовым описанием задачи.
-            frame = ...
-            if frame is Ellipsis:
-                raise NotImplementedError(
-                    "Заполните TODO frame в LeRobotWriter (см. Урок 4)."
-                )
+            frame = {
+                "observation.state": state.astype(np.float32),
+                "action": action.astype(np.float32),
+                "observation.images.front": obs.astype(np.uint8),
+                "task": "pick and place cube",
+            }
+
             self.dataset.add_frame(frame)
 
         self.dataset.save_episode()
