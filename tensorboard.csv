@@ -1,0 +1,4 @@
+model,last_train_loss,last_eval_loss,best_eval_loss,best_eval_loss_epoch
+bc_1k_mine,0.001888,0.04912,0.04775,99
+bc_1k,0.001719,0.03441,0.03399,92
+bc_10k,0.001719,0.01818,0.01806,97
