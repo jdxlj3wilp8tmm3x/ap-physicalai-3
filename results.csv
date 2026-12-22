@@ -1,0 +1,8 @@
+model,checkpoint,sr50,dropped,not_reached,not_lifted
+bc_1k_mine,best,37,13,0,0
+bc_1k_mine,last,37,12,0,1
+bc_1k,best,34,15,1,0
+bc_1k,last,34,13,1,2
+bc_10k,best,46,1,3,0
+bc_10k,last,50,0,0,0
+rl_expert,-,49,0,0,1
